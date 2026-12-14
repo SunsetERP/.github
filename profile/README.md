@@ -8,9 +8,7 @@
 
 <p align="center">
   <a href="https://sunseterp.org/">Website</a> ·
-  <a href="https://github.com/SunsetERP/SunsetERP">Code</a> ·
-  <a href="https://github.com/SunsetERP/SunsetERP/discussions">Discussions</a> ·
-  <a href="https://github.com/SunsetERP/SunsetERP/releases">Releases</a>
+  <a href="https://github.com/SunsetERP">Code</a>
 </p>
 
 <p align="center">
@@ -44,11 +42,10 @@ change without notice. There is no stable release yet.
 ## Where things are
 
 - Website: [sunseterp.org](https://sunseterp.org/). Documentation will be published there.
-- Code: [SunsetERP/SunsetERP](https://github.com/SunsetERP/SunsetERP). The repository is
-  moving to this organization. Until the move, the code lives in a private repository.
-- Questions and announcements: [GitHub Discussions](https://github.com/SunsetERP/SunsetERP/discussions).
-- Releases: [GitHub Releases](https://github.com/SunsetERP/SunsetERP/releases) and, later,
-  Maven Central.
+- Code: the repository is moving to this organization as `SunsetERP/SunsetERP`. Until the
+  move, the code lives in a private repository.
+- Questions, announcements and releases: GitHub Discussions and Releases on that repository
+  once it is public, and Maven Central later.
 - License: [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 Built by [SiteNetSoft](https://sitenetsoft.org/).
