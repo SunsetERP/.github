@@ -29,7 +29,7 @@ change without notice. There is no stable release yet.
 
 ## Stack
 
-- Runtime: Quarkus 3.40 on Java 25. JVM jar or GraalVM native image.
+- Runtime: Quarkus on Java 25. JVM jar or GraalVM native image.
 - Data and services: the Apache OFBiz entity engine and service engine, data model untouched.
 - REST under `/sunseterp/v1`: HAL links, schema.org context, RFC 9457 Problem Details,
   OpenAPI 3.1. SOAP through Apache CXF, off by default.
